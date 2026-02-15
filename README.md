@@ -215,6 +215,8 @@ These limitations are explicitly acknowledged, which is standard professional pr
    
        python3 aqi_pipeline.py
 
+   ![demo](asset/demo1.png)
+
 5. (Optional) Enable schedule
    Load the LaunchAgent plist to run automatically.
 
