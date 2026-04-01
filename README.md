@@ -3,7 +3,7 @@
 An end-to-end data engineering and analytics project that automatically collects air quality data, maintains historical records, and presents live analytical insights through a dashboard.
 
 This project focuses on correct data pipelines, reliable storage, and meaningful analytics, not just visualizations.
-
+## temporarly stopped due to internet unstablity
 ⸻
 
 ## Project Overview
