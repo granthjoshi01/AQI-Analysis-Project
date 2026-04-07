@@ -3,7 +3,7 @@
 An end-to-end data engineering and analytics project that automatically collects air quality data, maintains historical records, and presents live analytical insights through a dashboard.
 
 This project focuses on correct data pipelines, reliable storage, and meaningful analytics, not just visualizations.
-## temporarly stopped due to internet unstablity
+
 ⸻
 
 ## Project Overview
@@ -19,7 +19,7 @@ Key goals:
 **Note**: AQI values are categorical (1–5) and based on pollutant thresholds. Once the Very Poor threshold is crossed, AQI saturates at 5 even if pollutant concentrations continue to increase. Differences between cities are better understood by comparing individual pollutant levels.
 
 ⸻
-
+## The Plunge in the dashboard was due to internet unstability during that day 
 **Live Dashboard** : https://lookerstudio.google.com/reporting/febbd29c-ea0e-42f7-8d8c-a951bbfe91c0
 
 **Live spreadsheet** :https://docs.google.com/spreadsheets/d/1lbDIBplg5ONuxJjtqAfFaY5IqHj0SAYDNaj0z58xGuc/edit?usp=sharing
